@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Soheab's GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 116, Total Commits  : 7229, Total PRs: 471, Total Issues: 55, Contributed to (last year): 32</desc>
+        <desc id="descId">Total Stars Earned: 116, Total Commits  : 7235, Total PRs: 471, Total Issues: 55, Contributed to (last year): 32</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 31.865568657481617;
+        stroke-dashoffset: 31.864409835552394;
       }
     }
   
